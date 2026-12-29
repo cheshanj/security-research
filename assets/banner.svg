@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 212" role="img" aria-labelledby="title">
+<title id="title">Security research by Cheshan Panawaththe Widanelage</title>
+<rect width="960" height="212" rx="14" fill="#0f2f28"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="40" y="51" font-size="17" font-weight="600" letter-spacing="3" fill="#ff997d">PUBLIC DISCLOSURES</text>
+<text x="37" y="121" font-size="59" font-weight="700" letter-spacing="-2" fill="#f6f4ed">Security research</text>
+<text x="40" y="171" font-size="25" fill="#b3d9ca">Cheshan Panawaththe Widanelage</text>
+</g>
+<g fill="none" stroke="#437b6c" stroke-width="2">
+<path d="M634 52h78l54 54h144M634 160h78l108-108h90M766 106l54 54h90"/>
+<g fill="#0f2f28" stroke="#a3d3bf"><circle cx="634" cy="52" r="7"/><circle cx="634" cy="160" r="7"/><circle cx="910" cy="52" r="7"/><circle cx="910" cy="106" r="7"/><circle cx="910" cy="160" r="7"/></g>
+<rect x="755" y="95" width="22" height="22" rx="4" fill="#ff7a59" stroke="#ff7a59"/>
+</g></svg>
